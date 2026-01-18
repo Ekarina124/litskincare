@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "373784750747",
+    "project_id": "lit-skincare-1a8ff",
+    "storage_bucket": "lit-skincare-1a8ff.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:373784750747:android:ca0a767eb6b4fe2dee743e",
+        "android_client_info": {
+          "package_name": "com.example.lit_skincare"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "373784750747-veaihg3h3cip2v508rqat2jiev1026ra.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.lit_skincare",
+            "certificate_hash": "e3e184df313bdc07105832a692d866d955ea8d61"
+          }
+        },
+        {
+          "client_id": "373784750747-nv6t693cfeb7uu4d60v2s2ri4kk2gh0f.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBMafendB1SLHiPAIAHFMCc_utO8Ty0VW4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "373784750747-nv6t693cfeb7uu4d60v2s2ri4kk2gh0f.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "373784750747-7v1jf9btvp4utmoecc5393fcgs3dp6fg.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.litSkincare"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
